@@ -1,0 +1,51 @@
+sample_id,ticket_notes,root_cause,escalation_risk
+1,"Our renewal fee was collected after sales placed the subscription on hold. Please reverse the debit.",Billing & Invoicing,Low
+2,"Finance spotted the same tax line twice. They will file a chargeback unless it is fixed today.",Billing & Invoicing,High
+3,"The invoice has our old billing address. Please send an amended copy before the next payment run.",Billing & Invoicing,Low
+4,"The payment was taken again after we changed plans. I've asked finance to hold further renewals.",Billing & Invoicing,Medium
+5,"The statement shows two seats charged after we removed one last month. The customer wants to cancel unless it is corrected.",Billing & Invoicing,High
+6,"The promised refund has not reached the card. The customer has followed up twice this week.",Billing & Invoicing,Medium
+7,"The month-end statement applied the wrong volume discount. Can finance confirm the adjusted amount?",Billing & Invoicing,Low
+8,"The export job freezes after a few seconds. Payroll cannot be submitted for anyone in the office.",Technical Bug / Outage,High
+9,"Opening the invoice preview gives a blank page for all users. The invoice totals themselves are correct.",Technical Bug / Outage,High
+10,"The portal returns an error when an attachment is larger than a page. A smaller scan still uploads.",Technical Bug / Outage,Low
+11,"Saving a draft stopped working after the new release. We can still send replies using the legacy screen.",Technical Bug / Outage,Medium
+12,"The server times out whenever the team opens the dispatch board. Dispatch is blocked today.",Technical Bug / Outage,High
+13,"Settings crash when I open the color picker. The rest of the page is fine.",Technical Bug / Outage,Low
+14,"Search keeps showing a spinner and never returns results. This started again after the weekend change.",Technical Bug / Outage,Medium
+15,"The account is locked after the handset was replaced. The customer still has a backup administrator.",Account & Access,Low
+16,"My password reset link has expired again. Can you clear the lock on my account?",Account & Access,Medium
+17,"The old authenticator is tied to the only admin. All users have lost access to the console.",Account & Access,High
+18,"The contractor can sign in but their permissions don't include the shared folder. Please restore the project role.",Account & Access,Low
+19,"The verification code never arrives because the recovery address is outdated. The finance team cannot work until access is restored.",Account & Access,High
+20,"User needs a second person to approve access. The regular supervisor is back tomorrow morning.",Account & Access,Low
+21,"Login for the new account is blocked pending an identity check. The customer plans to wait for the verification call.",Account & Access,Low
+22,"The replacement case was marked for dispatch last week. Tracking has not updated and the customer is still waiting.",Delivery / Onboarding Delay,Medium
+23,"The setup appointment was moved again. The office cannot work until the connection is installed.",Delivery / Onboarding Delay,High
+24,"The courier says the shipment will arrive on Friday. Please confirm who can sign for it.",Delivery / Onboarding Delay,Low
+25,"Still waiting for onboarding after the handoff date. Customer says they will not renew if the project stalls another week.",Delivery / Onboarding Delay,High
+26,"Our replacement item has not left the depot. The site has a spare unit so it can wait until next week.",Delivery / Onboarding Delay,Low
+27,"The delivery missed the window again. Could the depot give us a date we can plan around?",Delivery / Onboarding Delay,Medium
+28,"The courier missed the install slot. The launch is blocked today because the new site has no equipment.",Delivery / Onboarding Delay,High
+29,"One rep said the return was approved and another rep said it was never filed. The customer has called again.",Agent Miscommunication,Medium
+30,"The chat agent promised the file was attached. Support later said no attachment had been requested.",Agent Miscommunication,Low
+31,"We received conflicting instructions on whether to keep the old device. Customer will write to the regulator if it isn't sorted.",Agent Miscommunication,High
+32,"A rep gave the wrong advice about which collection desk to use. The customer just needs a corrected address.",Agent Miscommunication,Low
+33,"The handoff team gave different instructions from the evening shift. Customer is upset at having to repeat their story.",Agent Miscommunication,Medium
+34,"The agent told me to close the case while it was being reviewed. The follow-up team then said it needed to stay open.",Agent Miscommunication,Medium
+35,"The first adviser said there was nothing to submit. Quality later told us the opposite and the customer plans to switch provider.",Agent Miscommunication,High
+36,"There is no option to schedule a report for Monday morning. Could this be added to the product?",Product Feature Gap,Low
+37,"The mobile version has never supported group edits. The customer asks whether this is planned.",Product Feature Gap,Low
+38,"We wish it could send a digest for several sites at once. The customer will not renew without that capability.",Product Feature Gap,High
+39,"Feature request for a second approval before a case can be archived. Their policy now requires it.",Product Feature Gap,Low
+40,"Our plan does not offer read-only guest access. The team can share a PDF for now.",Product Feature Gap,Low
+41,"There is no way to lock a report template. The customer can use a shared copy until this is added.",Product Feature Gap,Low
+42,"The customer needs a second time zone on each schedule. That display choice has never been available.",Product Feature Gap,Low
+43,"Customer asked where to find the public holiday hours. They only need a link to the hours page.",Other,Low
+44,"The note says the customer needs help and gives no details. Agent asked what happened.",Other,Low
+45,"Thank you for the quick call. The customer asked for a copy of the conversation.",Other,Low
+46,"The request was logged as urgent. The note says the site must stop work but gives no reason.",Other,High
+47,"Please move our call from Tuesday to Thursday. The owner will be on leave.",Other,Low
+48,"Customer wants to cancel but would not say what prompted the decision. Retention asked for a callback.",Other,High
+49,"The customer reopened the conversation and asked for another call. The earlier note does not describe the issue.",Other,Medium
+50,"The customer asked how long closed cases are kept. No fault with the service was reported.",Other,Low

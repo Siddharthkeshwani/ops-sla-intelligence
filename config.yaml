@@ -1,0 +1,35 @@
+enable_s3: true
+enable_bigquery: true
+enable_sheets: true
+
+bq_dataset: ops_sla_dw
+sla_target_pct: 90
+sla_penalty_usd:
+  Premium: 150
+  Standard: 75
+  Basic: 35
+
+batch_size: 10
+root_cause:
+  - Billing & Invoicing
+  - Technical Bug / Outage
+  - Account & Access
+  - Delivery / Onboarding Delay
+  - Agent Miscommunication
+  - Product Feature Gap
+  - Other
+sentiment:
+  - Positive
+  - Neutral
+  - Frustrated
+  - High Churn Risk
+escalation_risk:
+  - Low
+  - Medium
+  - High
+controllable_by:
+  - Support Ops
+  - Engineering
+  - Billing
+  - Third-Party
+  - Customer
