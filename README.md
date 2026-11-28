@@ -111,4 +111,4 @@ On the 50-row live evaluation with Groq's `openai/gpt-oss-20b`, accuracy rose fr
 
 See [setup guides](bi_and_automation/setup_guides.md) for Excel, Google Sheets, Looker Studio, alerting, and schedules.
 
-Live Looker Studio report: `[add report URL]`
+Live Looker Studio report: `https://datastudio.google.com/reporting/8cc4098a-69e1-490d-99db-b83d0ef02dc3`
