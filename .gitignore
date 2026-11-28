@@ -25,6 +25,7 @@ logs/
 
 ~$*.xlsx
 ~$.docx
+*.docx
 Operations_Customer_Support_SLA_Intelligence_Execution_Plan.docx
 Codex_Human_Style_and_Minimal_Build_Guide*.docx
 
